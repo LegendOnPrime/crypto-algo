@@ -1,0 +1,23 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Secrets / local config
+.env
+.env.*
+*.key
+*.pem
+
+# Logs, caches, exports
+*.log
+__pycache__/
+.cache/
+node_modules/
+*.csv
+exports/
+
+# AI assistant local context
+CLAUDE.md
+.claude/
