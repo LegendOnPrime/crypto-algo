@@ -111,7 +111,7 @@ v1 entered on the same EMA cross as v2, with a 2×ATR stop, a fixed 3×ATR targe
 | Fees / slippage | The original v1 code modelled a 0.26% fee plus slippage. The exact slippage value is not recorded. |
 | Benchmark | BTC buy-and-hold over the same window was about +45–50%, so **v1 lost badly to holding** |
 
-Source: `wiki/projects/crypto-algo.md` and `log.md`, entry dated 2026-06-18.
+Source: project notes, entry dated 2026-06-18.
 
 ### Trend Rider v2 — BTC daily
 
@@ -127,7 +127,7 @@ Source: `wiki/projects/crypto-algo.md` and `log.md`, entry dated 2026-06-18.
 | Fees / slippage | **none modelled** | **none modelled** |
 | Sizing | 100% of equity, no leverage | 100% of equity, no leverage |
 
-Sources: `wiki/projects/crypto-algo.md` and `log.md` (2026-06-18).
+Sources: project notes (2026-06-18).
 
 **Benchmark comparison, as recorded:**
 
@@ -141,7 +141,7 @@ Sources: `wiki/projects/crypto-algo.md` and `log.md` (2026-06-18).
   Recorded losing trades were small stops of about 2–7%.
 - **ETH check:** with the same untouched settings, recorded as **+18.68% with a 21% max drawdown**,
   against ETH buy-and-hold "about flat to negative". The timeframe and window were **not recorded
-  explicitly** (presumably 1D, 2022+). Source: project memory note, 2026-06-18.
+  explicitly** (presumably 1D, 2022+). Source: project notes, 2026-06-18.
 
 ### Trend Rider v3-EVAL (TR3E) — BTC, recorded window Dec 2023 → Jul 2026
 
@@ -159,7 +159,7 @@ Notes on the 1.5% run:
 - The exact risk value for the "changed risk setting" shorts run is not recorded.
 - Fees: 0.06% commission per the script defaults. Whether the Properties tab was changed is not recorded.
 
-Sources: `wiki/projects/crypto-algo.md` and `log.md`, entries dated 2026-07-05.
+Sources: project notes, entries dated 2026-07-05.
 
 **Verdict recorded on 2026-07-05:** Trend Rider cannot pass the evaluation at safe sizing.
 
@@ -173,8 +173,8 @@ Sources: `wiki/projects/crypto-algo.md` and `log.md`, entries dated 2026-07-05.
 
 Sources:
 
-- PBR and VBR: `wiki/projects/crypto-algo.md` and `log.md`, 2026-07-05.
-- PBRS: only the win rate and PF were written down, in the project memory note on 2026-07-05.
+- PBR and VBR: project notes, 2026-07-05.
+- PBRS: only the win rate and PF were written down, in the project notes on 2026-07-05.
 
 VBR was the best of the eval candidates. It was shelved because its return-to-drawdown ratio
 (about 1.5) is size-invariant: changing position size cannot move it to the roughly 2.2 the evaluation needed.
