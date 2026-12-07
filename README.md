@@ -248,3 +248,7 @@ Backtested performance is hypothetical, comes from a small number of trades, and
 evidence of future returns. Crypto assets are highly volatile, and leveraged trading can lose
 your entire stake quickly. Do not trade money you cannot afford to lose, and do not trade on
 the basis of anything here.
+
+## License
+
+MIT. See [`LICENSE`](LICENSE). You need your own API keys and accounts for any service this code talks to. None are included.
